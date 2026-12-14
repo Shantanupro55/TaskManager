@@ -1,0 +1,23 @@
+### 1. Get token
+POST http://127.0.0.1:8000/api/token/
+Content-Type: application/json
+
+{
+  "username": "shant",
+  "password": "admin12345"
+}
+
+### 2. List tasks
+GET http://127.0.0.1:8000/api/tasks/
+Authorization: Bearer PASTE_ACCESS_TOKEN_HERE
+
+### 3. Create task
+POST http://127.0.0.1:8000/api/tasks/
+Content-Type: application/json
+Authorization: Bearer PASTE_ACCESS_TOKEN_HERE
+
+{
+  "title": "Learn Django REST",
+  "description": "Finish the task API",
+  "status": "todo"
+}
